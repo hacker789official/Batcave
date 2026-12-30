@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BATCAVE — Independent Software Organization</title>
+<meta name="description" content="Batcave is an independent software organization founded by Arnav Rana, building thoughtful digital products including Alfred and Sidequests.">
+<meta property="og:title" content="BATCAVE — Building beyond the ordinary"><meta property="og:description" content="Independent software. Home of Alfred and Sidequests."><meta property="og:type" content="website">
+<meta name="theme-color" content="#09090B">
+<link rel="icon" href="public/images/favicon.png"><link rel="apple-touch-icon" href="public/images/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#09090B;--bg2:#0D0D12;--line:rgba(255,255,255,.09);--text:#F4F4F5;--sub:#A1A1AA;--gold:#D6AE3A;--cyan:#22CFE0;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+header{position:fixed;inset:0 0 auto;z-index:9;border-bottom:1px solid transparent;transition:.25s}
+header.solid,header.open{background:rgba(13,13,18,.88);backdrop-filter:blur(14px);border-color:var(--line)}
+nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;letter-spacing:.16em}.logo img{width:52px;mix-blend-mode:screen}.emblem{display:block;width:min(520px,100%);height:auto;margin:0 auto 24px;mix-blend-mode:screen}
+#menu{display:flex;gap:28px;font-size:.9rem;font-weight:500;color:var(--sub)}#menu a:hover,#menu a.on{color:var(--text)}#menu a.on{box-shadow:0 2px var(--text)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:10px 14px;font:inherit}
+h1,h2{line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,5.5rem)}h2{font-size:clamp(2rem,4.5vw,3.5rem)}p{color:var(--sub);max-width:58ch}
+.hero{text-align:center;padding:96px 0 72px;background:radial-gradient(50% 70% at 50% 25%,rgba(120,130,190,.11),transparent)}.hero p{margin:22px auto 0}
+.product{padding:88px 0;border-top:1px solid var(--line)}
+.name{display:block;font-weight:700;margin-bottom:16px}
+.head{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s}
+a.btn[href]:hover{transform:translateY(-2px);border-color:var(--sub)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#171204;box-shadow:0 8px 32px rgba(214,174,58,.22)}
+.btn.cyan{border-color:var(--cyan);color:var(--cyan)}
+.btn[aria-disabled]{opacity:.5;cursor:not-allowed;box-shadow:none}
+.meta{font-size:.85rem;margin-top:14px}
+.frame{border:1px solid var(--line);border-radius:14px;background:#000;overflow:auto;transition:transform .35s,box-shadow .35s}
+.frame img{display:block;width:100%;height:auto}
+.frame.a{box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 110px rgba(214,174,58,.13)}
+.frame.s{border-color:rgba(34,207,224,.35);box-shadow:0 24px 70px rgba(0,0,0,.7),0 0 80px rgba(34,207,224,.1)}
+.frame:hover{transform:translateY(-4px)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.features div{border-top:1px solid var(--line);padding-top:20px}.features h3{color:var(--gold);font-size:1.1rem;margin-bottom:6px}
+.cta{margin-top:64px;padding:44px;border-radius:18px;background:linear-gradient(120deg,rgba(214,174,58,.12),#121218 60%);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.split{width:min(1100px,100% - 40px)}
+.about{padding:120px 0;background:var(--bg2);border-block:1px solid var(--line)}.about h2{font-size:clamp(2.2rem,6vw,4.8rem);max-width:15ch;margin-bottom:32px}.about p{margin-left:auto}
+.founder{padding:88px 0;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+footer{border-top:1px solid var(--line);padding:48px 0 28px;font-size:.9rem;color:var(--sub)}
+.cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}.cols nav{height:auto;gap:22px;flex-wrap:wrap}
+.legal{margin-top:36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.js .reveal{opacity:0;transform:translateY(16px);transition:.6s}.js .reveal.in{opacity:1;transform:none}
+@media(max-width:760px){
+#burger{display:block}#menu{display:none;position:absolute;inset:64px 0 auto;flex-direction:column;gap:0;padding:8px 20px 16px;background:var(--bg2)}#menu a{padding:12px 0}header.open #menu{display:flex}
+.head,.features,.founder{grid-template-columns:1fr}.features{gap:24px}.product{padding:64px 0}.cta{padding:28px}.btn{justify-content:center;flex:1 1 100%}
+.frame img{width:720px;max-width:none}.swipe{display:block!important}}
+.swipe{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top"><img src="public/images/batcave-emblem.webp" alt="">BATCAVE</a>
+<div id="menu"><a href="#alfred">Alfred</a><a href="#sidequests">Sidequests</a><a href="#about">About</a><a data-link="founder">Founder</a><a data-link="github">GitHub</a></div>
+<button id="burger" aria-expanded="false" aria-controls="menu">Menu</button></nav></header>
+<main id="top">
+<section class="hero"><div class="wrap"><img class="emblem" src="public/images/batcave-emblem.webp" alt="Batcave bat emblem" width="1160" height="517"><h1>We build things<br>worth exploring.</h1><p>An independent software organization focused on creating thoughtful digital products, useful experiences, and software that makes everyday interactions better.</p></div></section>
+
+<section class="product" id="alfred"><div class="wrap">
+<div class="head"><div><span class="name" style="color:var(--gold)">Alfred, our flagship</span><h2>Music, served properly.</h2></div>
+<div><p>A music player built with Kotlin Multiplatform, with synced lyrics, offline playback and playlist import.</p>
+<div class="row"><a class="btn gold" data-link="alfredDownload">Download Alfred</a><a class="btn" data-link="alfredRepo">View on GitHub</a></div>
+<p class="meta" data-platforms></p></div></div>
+<div class="frame a reveal" tabindex="0" role="region" aria-label="Alfred screenshot"><img src="public/images/alfred-preview.webp" alt="Alfred desktop home screen with sidebar, mood filters, Speed dial grid and Song mixes" loading="lazy" width="1855" height="1078"></div>
+<p class="meta swipe">Swipe to see the whole screen.</p>
+<div class="features">
+<div><h3>Zero ads. Pure sound.</h3><p>A cleaner listening interface that keeps the focus on music.</p></div>
+<div><h3>Your music, offline.</h3><p>Download supported tracks and listen when you’re away from a connection.</p></div>
+<div><h3>Fast by design.</h3><p>A streamlined interface with smooth interactions and a focus on usability.</p></div></div>
+<p class="meta" style="margin-top:32px">Also inside: synced lyrics with translation, playlist import, casting, listening history, statistics and Listen Together. Open source under GPL-3.0.</p>
+<div class="cta"><div><h2>Make listening feel effortless.</h2><p>Meet Alfred, a more focused way to enjoy music.</p><p class="meta">Alfred version <span data-version></span></p></div><a class="btn gold" data-link="alfredDownload">Get Alfred</a></div>
+</div></section>
+
+<section class="product" id="sidequests"><div class="wrap"><span class="name" style="color:var(--cyan)">Sidequests</span><h2>Your next side quest.</h2><p style="margin-top:16px">A Batcave project for discovering movies, series and anime.</p></div></section>
+
+<section class="about" id="about"><div class="wrap"><h2>Independent by nature. Built with intention.</h2><p>Batcave is driven by curiosity, experimentation, and the belief that good software should feel as considered as it is useful. Every product starts with an idea and grows through building, testing, and improving.</p></div></section>
+<section class="wrap founder"><div><h2>Arnav Rana</h2><p>Founder, Batcave</p></div><div><p>Building independent software products with a focus on creativity, technology, and thoughtful user experiences.</p><div class="row"><a class="btn" data-link="founder">Visit founder website</a></div></div></section>
+</main>
+<footer><div class="wrap"><div class="cols"><div><strong style="color:var(--text);letter-spacing:.16em">BATCAVE</strong><p>Independent software. Built with intention.</p></div>
+<nav aria-label="Footer"><a href="#alfred">Alfred</a><a href="#sidequests">Sidequests</a><a href="#about">About</a><a data-link="founder">Founder</a></nav>
+<nav aria-label="Social"><a data-link="github">GitHub</a><a data-link="instagram">Instagram</a></nav></div>
+<div class="legal"><span>© 2026 BATCAVE. Built independently.</span><span>Founded by Arnav Rana</span></div></div></footer>
+<script>
+// Edit links, version and platforms here. Empty links show as "coming soon".
+const CONFIG={version:"1.0.5",platforms:["Android","Windows","macOS","Linux"],links:{
+founder:"https://arnavrana.netlify.app",instagram:"https://www.instagram.com/batcave.lab/",
+github:"https://github.com/hacker789official",
+alfredDownload:"https://github.com/hacker789official/alfred/releases/latest",alfredRepo:"https://github.com/hacker789official/alfred"}};
+const $=s=>document.querySelectorAll(s);
+$('[data-link]').forEach(a=>{const u=CONFIG.links[a.dataset.link];if(u){a.href=u;a.rel="noopener"}else{a.setAttribute('aria-disabled','true');a.title='Link coming soon';a.textContent+=' (soon)'}});
+$('[data-version]').forEach(e=>e.textContent=CONFIG.version);
+$('[data-platforms]').forEach(e=>e.textContent='Available for '+CONFIG.platforms.join(', '));
+const head=document.querySelector('header'),burger=document.getElementById('burger');
+const toggle=o=>{head.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>toggle(!head.classList.contains('open'));
+$('#menu a').forEach(a=>a.addEventListener('click',()=>toggle(false)));
+addEventListener('keydown',e=>e.key==='Escape'&&toggle(false));
+const spy=()=>{head.classList.toggle('solid',scrollY>10);let id='';$('#alfred,#sidequests,#about').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)id=s.id});$('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))};
+addEventListener('scroll',spy,{passive:true});spy();
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add('in'),io.unobserve(e.target))));$('.reveal').forEach(e=>io.observe(e))}
+</script></body></html>
