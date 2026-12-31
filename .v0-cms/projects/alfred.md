@@ -13,7 +13,7 @@ color: gold
 category: Cross-platform music player
 platform: Android, Windows, macOS, Linux
 role: Product design and engineering
-website: https://github.com/hacker789official/alfred/releases/latest
+website: https://batcavemusic.vercel.app/
 repository: https://github.com/hacker789official/alfred
 callToAction: Get Alfred
 features:
@@ -27,9 +27,9 @@ features:
     description: History, statistics, and Listen Together add context and company to the library.
 demos:
   - title: Get the latest release
-    description: See current Alfred downloads and release notes.
+    description: Downloads for Alfred, an unofficial YouTube Music client. Not affiliated with Google or YouTube.
     actionLabel: Download Alfred
-    actionUrl: https://github.com/hacker789official/alfred/releases/latest
+    actionUrl: https://batcavemusic.vercel.app/
   - title: Explore the source
     description: Browse the project and its open-source development.
     actionLabel: View on GitHub

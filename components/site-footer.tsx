@@ -15,6 +15,7 @@ export function SiteFooter() {
             <a href="https://github.com/hacker789official" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.instagram.com/batcave.lab/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://arnavrana.netlify.app" target="_blank" rel="noopener noreferrer">Founder</a>
+            <a href="mailto:arnavrana.dev@gmail.com">arnavrana.dev@gmail.com</a>
           </nav>
         </div>
         <div className="site-footer__legal">

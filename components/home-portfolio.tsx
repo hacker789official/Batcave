@@ -32,6 +32,7 @@ export function HomePortfolio({ projects }: { projects: PublishedProject[] }) {
                 </Link>
               )}
             </div>
+            <p><small>Unofficial YouTube Music client. Not affiliated with Google or YouTube.</small></p>
             {featured?.data.features.length ? (
               <nav className="hero-feature-links" aria-label="Explore Alfred features">
                 {featured.data.features.slice(0, 3).map((feature) => (
