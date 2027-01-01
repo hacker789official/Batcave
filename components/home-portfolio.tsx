@@ -31,6 +31,9 @@ export function HomePortfolio({ projects }: { projects: PublishedProject[] }) {
                   Explore Alfred <ArrowRight aria-hidden="true" size={16} />
                 </Link>
               )}
+              <Link className="button button--quiet" href="/projects/nightfall/">
+                Meet Nightfall <ArrowRight aria-hidden="true" size={16} />
+              </Link>
             </div>
             <p><small>Unofficial YouTube Music client. Not affiliated with Google or YouTube.</small></p>
             {featured?.data.features.length ? (

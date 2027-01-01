@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     template: "%s — BATCAVE",
   },
   description:
-    "Meet Alfred, Batcave’s cross-platform music player for synced lyrics, offline listening, playlists, and a library that stays yours. Explore Alfred first, then discover SideQuests and more Batcave projects.",
+    "Meet Alfred, Batcave’s cross-platform music player for synced lyrics, offline listening, playlists, and a library that stays yours. Then discover Nightfall — the Alfred Edition streaming app for movies, TV, and anime with offline downloads — and more Batcave projects.",
   openGraph: {
     title: "BATCAVE — Independent software, built with intention",
     description:
-      "Explore the independent digital products and experiments created at Batcave.",
+      "Explore Alfred, Nightfall, and the independent digital products and experiments created at Batcave.",
     type: "website",
   },
   icons: {

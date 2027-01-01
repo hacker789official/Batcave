@@ -9,7 +9,7 @@ tags:
   - Social
   - Entertainment
 image: /images/sidequests-reference.png
-order: 2
+order: 3
 color: cyan
 category: Story discovery platform
 platform: Responsive web
