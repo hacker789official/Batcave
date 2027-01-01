@@ -1,6 +1,6 @@
 ---
 title: Nightfall
-description: The Alfred Edition of SideQuests — stream and download movies, TV shows, and anime for offline, in a black-and-gold interface built to match Alfred.
+description: Stream and download movies, TV shows, and anime for offline — a Batcave original in a black-and-gold interface, sibling to Alfred.
 date: '2027-01-01'
 status: published
 tags:
@@ -44,20 +44,20 @@ demos:
 gallery:
   - src: /images/nightfall-preview.png
     alt: Nightfall home screen with a full-bleed featured anime hero, gold Play now and Download buttons, and a black-and-gold sidebar.
-    caption: Nightfall's rebuilt home — full-bleed hero, Play and Download front and center, in Alfred black and gold.
+    caption: Nightfall's rebuilt home — full-bleed hero, Play and Download front and center, in Batcave black and gold.
 ---
 
 ## Movies, shows, and anime — tonight or offline.
 
-Nightfall is the Alfred Edition of SideQuests: a streaming front door for movies, TV shows, and anime that finally treats downloads the way Netflix does. Find something to watch, press Download, and it is yours to watch offline — on the web, on desktop, or on Android.
+Nightfall is Batcave's streaming app — a sibling to Alfred, not a spin-off of it: a front door for movies, TV shows, and anime that finally treats downloads the way Netflix does. Find something to watch, press Download, and it is yours to watch offline — on the web, on desktop, or on Android.
 
 ## A download shelf that keeps up
 
 Downloads are tracked like a real shelf: active downloads show progress and can be paused or cancelled, completed titles stay saved so they can be reopened later, and interrupted downloads are marked clearly instead of vanishing. The desktop and Android apps handle the heavy lifting, while the web app keeps your list in sync.
 
-## Alfred's face, Nightfall's library
+## A face of its own
 
-The interface was rebuilt from scratch in Alfred's black-and-gold language — deep black surfaces, gold calls to action, and full-bleed featured art with Play and Download side by side. On mobile, Offline gets its own raised gold button in the floating bar, because that is the button you reach for on a train.
+The interface was rebuilt from scratch in Batcave's black-and-gold language — deep black surfaces, gold calls to action, and full-bleed featured art with Play and Download side by side. On mobile, Offline gets its own raised gold button in the floating bar, because that is the button you reach for on a train.
 
 ## SideQuests, grown up
 
