@@ -22,8 +22,8 @@ callToAction: Open Nightfall
 features:
   - title: Netflix-style offline downloads
     description: Download movies, TV episodes, and anime to watch without a connection — with progress, pause, cancel, and a shelf that remembers finished downloads.
-  - title: Built to match Alfred
-    description: "The rebuilt interface shares Alfred's black-and-gold identity: full-bleed featured heroes, gold Play and Download actions, and a floating mobile bar with Offline one tap away."
+  - title: A Batcave look of its own
+    description: "A rebuilt black-and-gold interface: full-bleed featured heroes, gold Play and Download actions, and a floating mobile bar with Offline one tap away."
   - title: Every screen, one home
     description: Movies, series, anime, manga, cartoons, and trending lanes live together, with a personal library, watch history, and friends with watch parties.
   - title: Every platform you own
